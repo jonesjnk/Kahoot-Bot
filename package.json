@@ -17,7 +17,7 @@
     "ink-text-input": "^6.0.0",
     "kahoot.js-latest": "^1.0.9",
     "react": "^19.3.1",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "oxfmt": "^0.82.0",
